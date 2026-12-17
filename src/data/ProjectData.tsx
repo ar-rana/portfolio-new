@@ -1,5 +1,6 @@
 import type { ProjectPanel } from "@/types";
-const incEdu = "/projects/inc_p.png";
+// const incEdu = "/projects/inc_p.png";
+const mhag = "/projects/mhag.png";
 const sportsManage = "/projects/sportsM.png";
 const algoVis = "/projects/algovis.png";
 const tweet = "/projects/tweet.png";
@@ -11,6 +12,7 @@ const ecommerce = "/projects/ecommerce.png";
 const disasterSys = "/projects/disasterSys.png";
 const scribeAI = "/projects/scribeAI.png";
 const finup = "/projects/finup.png";
+const caller = "projects/caller.png";
 
 export const projects: ProjectPanel[] = [
   {
@@ -19,6 +21,13 @@ export const projects: ProjectPanel[] = [
       "React, Spring Boot, Firestore, Redis, JUnit, Spring JPA, PostgreSQL, OpenFeign, Eureka, Docker, Spring Cloud",
     github: "https://github.com/ar-rana/E-Commerce",
     img: ecommerce,
+  },
+  {
+    title: "Caller Live",
+    techStk:
+      "Next.js, Node.js, Express, Livekit, Azure, Docker, Prisma, Better Auth, PostgreSQL, Tailwind, Sarvam API",
+    github: "https://github.com/ar-rana/Caller-Live",
+    img: caller,
   },
   {
     title: "Disaster Relief System",
@@ -30,7 +39,7 @@ export const projects: ProjectPanel[] = [
   {
     title: "ScribeAI",
     techStk:
-      "Next.js, XState, Node.js, Express, Socket.io, RabbitMQ, PostgreSQL, Prisma, Better Auth, TailwindCSS, Gemini API",
+      "Next.js, XState, Node.js, Express, Socket.io, RabbitMQ, PostgreSQL, Prisma, Better Auth, Tailwind, Gemini API",
     github: "https://github.com/ar-rana/ScribeAI",
     img: scribeAI,
   },
@@ -89,18 +98,18 @@ export const projects: ProjectPanel[] = [
     github: "https://github.com/ar-rana/Employee-Management-System",
     img: defaultImg,
   },
-  // {
-  //   title: "Monster Hunter - Arcade Game",
-  //   techStk: "HTML, CSS, JS",
-  //   github: "https://github.com/ar-rana/MonsterHunter",
-  //   img: mhag,
-  //   project_link: "https://monster-hunter-aryan-ranas-projects.vercel.app/",
-  // },
   {
-    title: "Inclusive Education Website",
-    techStk: "HTML, CSS",
-    github: "https://github.com/ar-rana/Inclusive-Education-Frontend-Website",
-    img: incEdu,
-    project_link: "https://inclusive-education-frontend-website.vercel.app/",
+    title: "Monster Hunter - Arcade Game",
+    techStk: "HTML, CSS, JS",
+    github: "https://github.com/ar-rana/MonsterHunter",
+    img: mhag,
+    project_link: "https://monster-hunter-aryan-ranas-projects.vercel.app/",
   },
+  // {
+  //   title: "Inclusive Education Website",
+  //   techStk: "HTML, CSS",
+  //   github: "https://github.com/ar-rana/Inclusive-Education-Frontend-Website",
+  //   img: incEdu,
+  //   project_link: "https://inclusive-education-frontend-website.vercel.app/",
+  // },
 ];
